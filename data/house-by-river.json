@@ -1,0 +1,38 @@
+{
+  "id": "house-by-river",
+  "title": "The House by the River",
+  "rounds": {
+    "1": {
+      "sharedStory": "You were all guests at the house by the river that weekend.\n\nThe host was found dead on Sunday morning. Drowning, they said.\n\nBut the river was shallow that day. Barely ankle-deep.\n\nSomeone held them under. Someone watched them struggle.\n\nThe house had six guests that weekend.\nFour of you are in this room.\n\nTwo others are gone now.\n\nOne left before the body was found.\nOne never came back from the river that night.\n\nYou all remember something different.\nYou all remember something you wish you didn't.",
+      "roles": {
+        "murderer": "YOU ARE THE ONE WHO DID IT\n\nYou held them under. You don't know why you did it.\nYou were angry. You're still angry.\n\nThe Witness saw you at the river that night.\nYou don't know if they saw what you did.\n\nYou were wearing a blue shirt with a white pattern.\n\nThis round, you can send one anonymous whisper to one person.\n\nMake it count.",
+        "witness": "YOU ARE THE WITNESS\n\nYou went to the river at midnight to be alone.\n\nYou saw someone holding the victim's head under the water.\n\nYou didn't see their face. Just their shirt — blue, with a white pattern.\n\nYou don't know who owns that shirt.\n\nYou never told anyone. Until now.\n\nMaybe you should have.\n\nThis round, you can send one anonymous whisper to one person.\n\nYou'll sense something about their truth when they whisper back.",
+        "civilian": "YOU ARE ONE OF THE OTHERS\n\nYou brought the sedatives.\n\nYour doctor prescribed them for your insomnia.\n\nYou left the bottle on the kitchen counter.\n\nSomeone used them.\n\nYou don't know who. But you know you're partly responsible.\n\nThat's your secret. That's your guilt.\n\nThis round, you can send one anonymous whisper to one person."
+      },
+      "revelation": "No one is certain. Not yet.\n\nThe story continues.",
+      "readingTime": 90,
+      "silenceTime": 30,
+      "discussionTime": 180
+    },
+    "2": {
+      "sharedStory": "The autopsy showed signs of a sedative.\n\nNot enough to kill. Just enough to make someone helpless.\n\nSomeone in the house had access to sedatives.\n\nSomeone brought them there.\n\nSomeone put them in a drink.\n\nYou remember the toast. You remember the laughter.\n\nYou remember someone saying \"To new beginnings\" and meaning something else.\n\nThe person who said it might be sitting beside you right now.",
+      "roles": {
+        "murderer": "PRIVATE THOUGHT:\n\nThe Witness is watching you. You can feel it.\n\nThey saw your shirt. They might not realize it was you. Yet.\n\nYou have time. But not much.\n\nThis round, you can send one anonymous whisper to one person.\n\nMake it count.",
+        "witness": "PRIVATE THOUGHT:\n\nThe person in the blue shirt... you've seen someone wear that.\n\nYou can't remember who. But you saw it this weekend.\n\nThis round, you can send one anonymous whisper to one person.\n\nYou'll sense something about their truth when they whisper back.",
+        "civilian": "PRIVATE THOUGHT:\n\nYour sedatives. Someone used them to make the victim helpless.\n\nSomeone in this room knows you brought them.\n\nDo you admit it? Do you hide it?\n\nThis round, you can send one anonymous whisper to one person."
+      },
+      "revelation": "This is the end. The truth will be spoken soon.",
+      "readingTime": 90,
+      "silenceTime": 30,
+      "discussionTime": 180
+    }
+  },
+  "resolution": {
+    "murdererRevealed": "THE TRUTH, SPOKEN AT LAST:\n\n{name} was The One Who Did It.\n\nThey held them under. They were angry. They're still angry.",
+    "witnessRole": "{name} was The Witness.\n\nThey saw them at the river that night. They stayed silent.\nUntil now.",
+    "civilianRole": "{name} was One Of The Others.\n\nThey carried guilt. But not this guilt.",
+    "correctVote": "The group voted correctly.\n\nBut everyone carried something.\n\nNo one is innocent.\n\nNot really.",
+    "wrongVote": "The group was wrong.\n\n{name} escapes with their secret.\n\nThe truth remains unspoken.",
+    "noConsensus": "No one could say for certain.\n\nThe truth remains unspoken.\n\nEveryone carries their burden alone."
+  }
+}
