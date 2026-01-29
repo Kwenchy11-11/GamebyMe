@@ -272,17 +272,31 @@ function updatePhaseDisplay() {
 function showSharedStory(content, readingTime) {
     showScreen(elements.gameScreen);
 
+    // Break content into paragraphs for better readability
+    const paragraphs = content.split('\n\n').map(p => `<p>${p}</p>`).join('');
+
     elements.gameContent.innerHTML = `
-        <div class="narrative-text">${content}</div>
-        <div class="timer" id="reading-timer">${readingTime} seconds remaining...</div>
+        <div class="narrative-text">${paragraphs}</div>
+        <div class="timer" id="reading-timer">Reading time: ${Math.floor(readingTime / 60)}:${(readingTime % 60).toString().padStart(2, '0')}</div>
+        <div class="progress-bar" id="progress-bar">
+            <div class="progress-fill" id="progress-fill"></div>
+        </div>
     `;
 
     let timeLeft = readingTime;
+    const timerEl = document.getElementById('reading-timer');
+    const progressFill = document.getElementById('progress-fill');
+
     const timer = setInterval(() => {
         timeLeft--;
-        const timerEl = document.getElementById('reading-timer');
         if (timerEl) {
-            timerEl.textContent = `${timeLeft} seconds remaining...`;
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            timerEl.textContent = `Reading time: ${minutes}:${seconds.toString().padStart(2, '0')}`;
+        }
+        if (progressFill) {
+            const progress = ((readingTime - timeLeft) / readingTime) * 100;
+            progressFill.style.width = `${progress}%`;
         }
         if (timeLeft <= 0) {
             clearInterval(timer);

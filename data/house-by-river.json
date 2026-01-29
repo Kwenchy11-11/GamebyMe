@@ -10,9 +10,9 @@
         "civilian": "YOU ARE ONE OF THE OTHERS\n\nYou brought the sedatives.\n\nYour doctor prescribed them for your insomnia.\n\nYou left the bottle on the kitchen counter.\n\nSomeone used them.\n\nYou don't know who. But you know you're partly responsible.\n\nThat's your secret. That's your guilt.\n\nThis round, you can send one anonymous whisper to one person."
       },
       "revelation": "No one is certain. Not yet.\n\nThe story continues.",
-      "readingTime": 90,
+      "readingTime": 60,
       "silenceTime": 30,
-      "discussionTime": 180
+      "discussionTime": 120
     },
     "2": {
       "sharedStory": "The autopsy showed signs of a sedative.\n\nNot enough to kill. Just enough to make someone helpless.\n\nSomeone in the house had access to sedatives.\n\nSomeone brought them there.\n\nSomeone put them in a drink.\n\nYou remember the toast. You remember the laughter.\n\nYou remember someone saying \"To new beginnings\" and meaning something else.\n\nThe person who said it might be sitting beside you right now.",
@@ -22,9 +22,9 @@
         "civilian": "PRIVATE THOUGHT:\n\nYour sedatives. Someone used them to make the victim helpless.\n\nSomeone in this room knows you brought them.\n\nDo you admit it? Do you hide it?\n\nThis round, you can send one anonymous whisper to one person."
       },
       "revelation": "This is the end. The truth will be spoken soon.",
-      "readingTime": 90,
+      "readingTime": 60,
       "silenceTime": 30,
-      "discussionTime": 180
+      "discussionTime": 120
     }
   },
   "resolution": {

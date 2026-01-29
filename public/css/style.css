@@ -93,6 +93,48 @@ h2 {
     padding: 2rem;
     border-left: 3px solid #333;
     margin: 1.5rem 0;
+    max-height: 60vh;
+    overflow-y: auto;
+    animation: fadeInText 1.5s ease-in;
+}
+
+.narrative-text p {
+    margin-bottom: 1rem;
+    opacity: 0;
+    animation: fadeInParagraph 0.8s ease-in forwards;
+}
+
+.narrative-text p:nth-child(1) { animation-delay: 0.2s; }
+.narrative-text p:nth-child(2) { animation-delay: 0.4s; }
+.narrative-text p:nth-child(3) { animation-delay: 0.6s; }
+.narrative-text p:nth-child(4) { animation-delay: 0.8s; }
+.narrative-text p:nth-child(5) { animation-delay: 1.0s; }
+.narrative-text p:nth-child(6) { animation-delay: 1.2s; }
+.narrative-text p:nth-child(7) { animation-delay: 1.4s; }
+.narrative-text p:nth-child(8) { animation-delay: 1.6s; }
+.narrative-text p:nth-child(9) { animation-delay: 1.8s; }
+.narrative-text p:nth-child(10) { animation-delay: 2.0s; }
+
+@keyframes fadeInText {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInParagraph {
+    from {
+        opacity: 0;
+        transform: translateX(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
 }
 
 /* ============================================
@@ -453,6 +495,35 @@ button {
 
 .messages::-webkit-scrollbar-thumb:hover {
     background: #444;
+}
+
+/* ============================================
+   PROGRESS BAR
+   ============================================ */
+
+.progress-bar {
+    width: 100%;
+    height: 4px;
+    background-color: #222;
+    border-radius: 2px;
+    margin: 1rem 0;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #333 0%, #555 100%);
+    width: 0%;
+    transition: width 1s linear;
+}
+
+.timer {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #888;
+    margin: 1rem 0;
+    font-family: monospace;
+    letter-spacing: 0.1em;
 }
 
 /* Responsive */
