@@ -12,5 +12,5 @@ const CONFIG = {
 // Auto-detect environment
 if (window.location.hostname !== 'localhost' && window.location.hostname !== '127.0.0.1') {
     // Production environment - use Railway URL
-    CONFIG.WS_URL = 'wss://murder-mystery-server.up.railway.app';
+    CONFIG.WS_URL = 'wss://gamebyme-production.up.railway.app';
 }
